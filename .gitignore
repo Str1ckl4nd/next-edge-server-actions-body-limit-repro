@@ -1,0 +1,4 @@
+.next/
+node_modules/
+payload.bin
+package-lock.json
